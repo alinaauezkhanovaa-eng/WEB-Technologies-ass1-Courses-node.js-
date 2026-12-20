@@ -1,0 +1,65 @@
+[
+  {
+    "id": "69adb195-c1b7-48e3-8fdc-75b6d36edfe7",
+    "title": "Introduction to Web Technologies",
+    "instructor": "Aigerim Sadykova",
+    "level": "beginner",
+    "credits": 5,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "46c03430-f228-4991-9654-b5625d1ee03b",
+    "title": "Web Technologies 2 (Back End)",
+    "instructor": "Daniyar Omarov",
+    "level": "intermediate",
+    "credits": 6,
+    "createdAt": "2026-12-01T09:05:00.000Z",
+    "updatedAt": "2026-12-01T09:05:00.000Z"
+  },
+  {
+    "id": "96cf07f9-0b4b-494c-a292-0acf7c09c953",
+    "title": "Database Systems",
+    "instructor": "Marat Zhunussov",
+    "level": "intermediate",
+    "credits": 6,
+    "createdAt": "2026-12-02T10:00:00.000Z",
+    "updatedAt": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "id": "137151b8-2597-4a28-98e8-2c4a0fbfb552",
+    "title": "Design and Analysis of Algorithms",
+    "instructor": "Aliya Nurgaliyeva",
+    "level": "advanced",
+    "credits": 7,
+    "createdAt": "2026-12-02T10:30:00.000Z",
+    "updatedAt": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "id": "53001dbc-ece6-4b23-b653-8641f317abdb",
+    "title": "Computer Organization and Architecture",
+    "instructor": "Timur Bekov",
+    "level": "beginner",
+    "credits": 4,
+    "createdAt": "2026-12-03T11:00:00.000Z",
+    "updatedAt": "2026-12-03T11:00:00.000Z"
+  },
+  {
+    "id": "2d75a1cb-9812-42ce-85cc-1dfab6c6342b",
+    "title": "Distributed Systems",
+    "instructor": "Sanzhar Akhmetov",
+    "level": "advanced",
+    "credits": 8,
+    "createdAt": "2026-12-03T11:30:00.000Z",
+    "updatedAt": "2026-12-03T11:30:00.000Z"
+  },
+  {
+    "id": "8aaca418-21ae-40ff-afc9-20b8a19bfe85",
+    "title": "Prepare slides course",
+    "instructor": "Test Teacher",
+    "level": "beginner",
+    "credits": 3,
+    "createdAt": "2026-12-20T12:44:37.229Z",
+    "updatedAt": "2026-12-20T12:44:37.229Z"
+  }
+]
