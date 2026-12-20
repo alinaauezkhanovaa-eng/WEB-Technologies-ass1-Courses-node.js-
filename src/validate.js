@@ -10,7 +10,7 @@ const rules = {
     check: (v) => (isNonEmptyString(v) ? null : 'title must be a non-empty string'),
   },
   instructor: {
-    required: false,
+    required: true,
     check: (v) => (isNonEmptyString(v) ? null : 'instructor must be a non-empty string'),
   },
   level: {
@@ -18,7 +18,7 @@ const rules = {
     check: (v) => (LEVELS.includes(v) ? null : `level must be one of: ${LEVELS.join(', ')}`),
   },
   credits: {
-    required: false,
+    required: true,
     check: (v) =>
       Number.isInteger(v) && v >= 1 && v <= 10 ? null : 'credits must be an integer from 1 to 10',
   },
