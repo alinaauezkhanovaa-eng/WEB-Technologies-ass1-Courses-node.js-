@@ -19,12 +19,12 @@ npm run dev
 
 ## Course fields
 
-| Field | Type / rule |
-|-------|-------------|
-| `title` | non-empty string |
-| `instructor` | non-empty string |
-| `level` | `beginner`, `intermediate` or `advanced` |
-| `credits` | integer from 1 to 10 |
+| Field | Type / rule |Required|
+|-------|-------------|--------|
+| `title` | non-empty string |yes|
+| `instructor` | non-empty string |no|
+| `level` | `beginner`, `intermediate` or `advanced` |yes|
+| `credits` | integer from 1 to 10 |no|
 
 `id`, `createdAt` and `updatedAt` are set by the server; values sent by the client are ignored.
 
